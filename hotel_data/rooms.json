@@ -1,0 +1,113 @@
+[
+  {
+    "room_id": "101",
+    "room_type": "Standard",
+    "price_per_night": 79.99,
+    "max_occupancy": 2,
+    "amenities": [
+      "Free WiFi",
+      "TV",
+      "Bathroom"
+    ]
+  },
+  {
+    "room_id": "102",
+    "room_type": "Standard",
+    "price_per_night": 79.99,
+    "max_occupancy": 2,
+    "amenities": [
+      "Free WiFi",
+      "TV",
+      "Bathroom"
+    ]
+  },
+  {
+    "room_id": "103",
+    "room_type": "Standard",
+    "price_per_night": 79.99,
+    "max_occupancy": 2,
+    "amenities": [
+      "Free WiFi",
+      "TV",
+      "Bathroom"
+    ]
+  },
+  {
+    "room_id": "104",
+    "room_type": "Standard",
+    "price_per_night": 79.99,
+    "max_occupancy": 2,
+    "amenities": [
+      "Free WiFi",
+      "TV",
+      "Bathroom"
+    ]
+  },
+  {
+    "room_id": "201",
+    "room_type": "Deluxe",
+    "price_per_night": 129.99,
+    "max_occupancy": 3,
+    "amenities": [
+      "Free WiFi",
+      "Smart TV",
+      "Mini Bar",
+      "Balcony",
+      "Premium Bathroom"
+    ]
+  },
+  {
+    "room_id": "202",
+    "room_type": "Deluxe",
+    "price_per_night": 129.99,
+    "max_occupancy": 3,
+    "amenities": [
+      "Free WiFi",
+      "Smart TV",
+      "Mini Bar",
+      "Balcony",
+      "Premium Bathroom"
+    ]
+  },
+  {
+    "room_id": "203",
+    "room_type": "Deluxe",
+    "price_per_night": 129.99,
+    "max_occupancy": 3,
+    "amenities": [
+      "Free WiFi",
+      "Smart TV",
+      "Mini Bar",
+      "Balcony",
+      "Premium Bathroom"
+    ]
+  },
+  {
+    "room_id": "301",
+    "room_type": "Suite",
+    "price_per_night": 199.99,
+    "max_occupancy": 4,
+    "amenities": [
+      "Free WiFi",
+      "Smart TV",
+      "Full Bar",
+      "Living Room",
+      "Jacuzzi",
+      "Concierge"
+    ]
+  },
+  {
+    "room_id": "302",
+    "room_type": "Suite",
+    "price_per_night": 199.99,
+    "max_occupancy": 4,
+    "amenities": [
+      "Free WiFi",
+      "Smart TV",
+      "Full Bar",
+      "Living Room",
+      "Jacuzzi",
+      "Concierge"
+    ]
+  }
+]

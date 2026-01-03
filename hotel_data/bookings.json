@@ -1,0 +1,48 @@
+[
+  {
+    "booking_id": "C6FA825F",
+    "guest_name": "John Doe",
+    "guest_email": "john@example.com",
+    "room": {
+      "room_id": "201",
+      "room_type": "Deluxe",
+      "price_per_night": 129.99,
+      "max_occupancy": 3,
+      "amenities": [
+        "Free WiFi",
+        "Smart TV",
+        "Mini Bar",
+        "Balcony",
+        "Premium Bathroom"
+      ]
+    },
+    "check_in_date": "2025-12-31T07:50:03.579343",
+    "check_out_date": "2026-01-03T07:50:03.579343",
+    "num_guests": 2,
+    "status": "Confirmed",
+    "booking_date": "2025-12-30T07:50:03.579952",
+    "total_cost": 389.97
+  },
+  {
+    "booking_id": "BDD4B612",
+    "guest_name": "Jane Smith",
+    "guest_email": "jane@example.com",
+    "room": {
+      "room_id": "102",
+      "room_type": "Standard",
+      "price_per_night": 79.99,
+      "max_occupancy": 2,
+      "amenities": [
+        "Free WiFi",
+        "TV",
+        "Bathroom"
+      ]
+    },
+    "check_in_date": "2026-01-04T07:50:03.580893",
+    "check_out_date": "2026-01-06T07:50:03.580893",
+    "num_guests": 1,
+    "status": "Cancelled",
+    "booking_date": "2025-12-30T07:50:03.581131",
+    "total_cost": 159.98
+  }
+]

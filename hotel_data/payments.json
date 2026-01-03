@@ -1,0 +1,11 @@
+[
+  {
+    "payment_id": "F194C94E",
+    "booking_id": "C6FA825F",
+    "amount": 389.97,
+    "payment_method": "Credit Card",
+    "status": "Success",
+    "payment_date": "2025-12-30T07:50:03.580556",
+    "transaction_id": "ED84F1D3-E3F"
+  }
+]
